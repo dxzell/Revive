@@ -1,0 +1,6 @@
+name: Revive
+version: '1.0'
+main: com.dxzell.revive.Revive
+api-version: '1.21'
+commands:
+  test:
